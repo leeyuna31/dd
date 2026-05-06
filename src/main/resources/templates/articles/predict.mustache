@@ -1,0 +1,20 @@
+<h2>자동차 MPG 예측</h2>
+
+<form action="/articles/predict" method="post">
+  <input name="cylinders" placeholder="cylinders">
+  <input name="displacement" placeholder="displacement">
+  <input name="horsepower" placeholder="horsepower">
+  <input name="weight" placeholder="weight">
+  <input name="acceleration" placeholder="acceleration">
+  <input name="model_year" placeholder="model_year">
+
+  <input name="origin_1" placeholder="origin_1">
+  <input name="origin_2" placeholder="origin_2">
+  <input name="origin_3" placeholder="origin_3">
+
+  <button type="submit">예측하기</button>
+</form>
+
+{{#mpg}}
+<p>예측 MPG: {{mpg}}</p>
+{{/mpg}}
